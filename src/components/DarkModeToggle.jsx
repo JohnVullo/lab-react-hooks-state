@@ -1,10 +1,12 @@
 import React from 'react'
 
-const DarkModeToggle = () => {
-  // TODO: Implement dark mode toggle logic
+//Component that takes props of boolean darkmode variable and onToggle function
+const DarkModeToggle = ({darkmode, onToggle}) => {
 
+  //On button click, onToggle function is clicked.  Text is changed via darkmode boolean.
+  //If darkmode boolean variable is false, display 'light', else display 'dark'
   return (
-    <button>Toggle Dark Mode {/* TODO: Update this text from Dark to Light dynamically */}</button>
+    <button type="button" onClick={onToggle}>Toggle {darkmode ? 'Light' : 'Dark'} Mode</button>
   )
 }
 
